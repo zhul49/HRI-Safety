@@ -99,6 +99,8 @@ acceleration, circles for robot and people) against MPC and MPC + CBF, on CPU.
 [Stretch-Teleop](https://github.com/zhul49/Stretch-Teleop)) and limits only the base, the lift and the arm. Wrist, head
 and gripper commands pass through.
 
+![Depth guard architecture: camera frames and joint state go to a perception process (YOLOv8 person segmentation, person depth points, robot frame), then to the guard (gaps, barriers, CBF-QP), which turns the nominal command into a safe command for the robot](docs/media/depth_guard_architecture.png)
+
 | The guard sees | What happens |
 |---|---|
 | A person (or, in the policy client, any obstacle) ahead of the base (head camera) | Forward speed slows from 0.90 m and stops at 0.35 m from the bumper; with retreat on, the base backs and turns away |
