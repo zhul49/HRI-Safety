@@ -149,6 +149,18 @@ models) and import it as `scripts.safety.*`, so they are included for reference 
 
 ---
 
+## Datasets
+
+The demonstrations collected alongside this work are on the Hugging Face Hub, in LeRobot v2.1 format (head and wrist
+camera video, 11-D state, 8-D action, task sentence, 10 Hz):
+
+| Dataset | What it contains |
+|---|---|
+| [Huggingzhu1/stretch_real_teleop_v3](https://huggingface.co/datasets/Huggingzhu1/stretch_real_teleop_v3) | Real Stretch 3 demonstrations teleoperated with a Meta Quest 3 ([Stretch-Teleop](https://github.com/zhul49/Stretch-Teleop)): pick-up, put-into-box and cup-into-cup on a cluttered table |
+| [Huggingzhu1/stretch_pickup_nav_detour_v5](https://huggingface.co/datasets/Huggingzhu1/stretch_pickup_nav_detour_v5) | Simulated Stretch demonstrations (2,337 episodes): navigation and pick-up, including episodes where a person crosses the robot's path and the robot stops and detours |
+
+---
+
 ## Tests
 
 ```bash
